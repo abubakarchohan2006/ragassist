@@ -1,4 +1,8 @@
+node_modules/
+.next/
 venv/
-.env
 __pycache__/
-.pytest_cache/
+.env
+.env.local
+backend/uploads/
+ragassist_files.txt
